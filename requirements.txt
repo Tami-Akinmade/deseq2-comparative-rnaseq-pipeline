@@ -1,0 +1,8 @@
+dplyr
+tidyverse
+readr
+magrittr
+pheatmap
+RColorBrewer
+ggrepel
+gridExtra
