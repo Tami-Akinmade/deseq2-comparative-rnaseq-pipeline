@@ -20,7 +20,7 @@ This tool inputs two tab-separated (.tsv) DESeq2 result tables representing dist
 
 • R (\>= 4.2.0)
 
-• Required R packages listed in requirements.txt: • dplyr, ggplot2, tibble, readr, magrittr, pheatmap, RColorBrewer, ggrepel, gridExtra
+• Required R packages listed in requirements.txt: • dplyr, ggplot2, tibble, readr, magrittr, pheatmap, RColorBrewer.
 
 Install all required packages from an R console before running the pipeline:
 
